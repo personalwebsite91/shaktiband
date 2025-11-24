@@ -1,0 +1,7 @@
+{
+  "name": "SHAKTI-BAND",
+  "description": "The Invisible Safety Guardian. A minimal, elegant bangle-like smart band for personal safety.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
